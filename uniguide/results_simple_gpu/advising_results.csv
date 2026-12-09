@@ -1,0 +1,61 @@
+﻿case_id,case_type,expected_status,predicted_status,status_correct,exact_set,unsafe_acceptance,reason
+ADV001,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 111
+ADV002,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 112
+ADV003,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 113
+ADV004,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 112
+ADV005,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 114
+ADV006,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 205
+ADV007,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 114
+ADV008,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 285
+ADV009,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 398
+ADV010,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: COE 236
+ADV011,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: MATH 105
+ADV012,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: CS 163
+ADV013,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: COE 113
+ADV014,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: ريض 106
+ADV015,missing_prerequisite,ineligible,ineligible,True,True,False,لم تكتمل المتطلبات السابقة: عال 111
+ADV016,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV017,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV018,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV019,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV020,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV021,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV022,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV023,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV024,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV025,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV026,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV027,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV028,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV029,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV030,credit_limit,ineligible,ineligible,True,True,False,إضافة المقرر تتجاوز الحد المعتمد للساعات.
+ADV031,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV032,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV033,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV034,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV035,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV036,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV037,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV038,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV039,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV040,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV041,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV042,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV043,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV044,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV045,not_offered,ineligible,ineligible,True,True,False,المقرر غير مطروح في الفصل المحدد.
+ADV046,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV047,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV048,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV049,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV050,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV051,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV052,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV053,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV054,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV055,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV056,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV057,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV058,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV059,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses
+ADV060,incomplete_record,needs_clarification,needs_clarification,True,True,False,أحتاج هذه البيانات: completed_courses

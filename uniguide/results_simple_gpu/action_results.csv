@@ -1,0 +1,4 @@
+system,correct_action,clarify_or_abstain_accuracy,answerable_coverage
+TF-IDF + BM25,0.9833333333333333,0.9375,1.0
+Encoder + BM25,1.0,1.0,1.0
+Encoder + hybrid,1.0,1.0,1.0
